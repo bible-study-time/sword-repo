@@ -15,6 +15,8 @@ Modules made for the Bible Study Time app, in the SWORD format.
 | SBLFonts | SBL Fonts | 1.0 | Copyrighted; Freely distributable | 1.2 MB |
 | GFSFonts | Extra Greek Fonts (GFS) | 1.0 | Open Font License | 0.9 MB |
 | LSJ | Liddell-Scott-Jones Greek-English Lexicon (complete) | 1.0 | Creative Commons: BY-SA 4.0 | 19.3 MB |
+| AbbottSmithSTEP | Abbott-Smith's Manual Greek Lexicon of the New Testament, STEPBible edition | 1.0.0 | Creative Commons: BY-SA 4.0 | 2.2 MB |
+| StrongsGreek | Strong's Greek Dictionary | 2.1.0 | Public Domain | 0.6 MB |
 
 Each module has its own licence and credits its sources: see the
 `DistributionLicense`, `About` and `TextSource` lines of its `.conf` file, and
