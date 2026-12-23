@@ -10,7 +10,7 @@ Modules made for the Bible Study Time app, in the SWORD format.
 | Module | Name | Version | Licence | Size |
 |---|---|---|---|---|
 | Dodson | Dodson Greek-English Lexicon | 1.0.2 | Public Domain | 0.4 MB |
-| EssentialEnglishFonts | Essential English Fonts | 1.0 | Open Font License | 0.0 MB |
+| EssentialEnglishFonts | Essential English Fonts | 1.0 | Open Font License | under 0.1 MB |
 | CulmusFonts | Culmus Hebrew Fonts | 1.0 | GPL | 0.8 MB |
 | SBLFonts | SBL Fonts | 1.0 | Copyrighted; Freely distributable | 1.2 MB |
 | GFSFonts | Extra Greek Fonts (GFS) | 1.0 | Open Font License | 0.9 MB |
